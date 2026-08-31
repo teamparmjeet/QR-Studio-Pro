@@ -1,0 +1,7 @@
+{
+  "name": "QR Studio Pro",
+  "description": "Create beautiful, branded, and high-contrast custom QR codes that still scan. 100% client-side QR design suite with logos, frames, gradients, real-time validation, and batch generation.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
