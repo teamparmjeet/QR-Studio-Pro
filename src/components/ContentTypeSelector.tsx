@@ -38,7 +38,7 @@ export const CONTENT_TYPE_TABS: {
   { id: 'email', label: 'Email', icon: Mail, description: 'Pre-filled email message' },
   { id: 'phone', label: 'Phone', icon: Phone, description: 'Direct dial number' },
   { id: 'sms', label: 'SMS', icon: MessageSquare, description: 'Direct text message' },
-  { id: 'location', label: 'Location', icon: MapPin, description: 'Geo coordinates & map' },
+  // { id: 'location', label: 'Location', icon: MapPin, description: 'Geo coordinates & map' },
   { id: 'event', label: 'Event', icon: Calendar, description: 'Calendar event invite' },
   { id: 'app', label: 'App', icon: Smartphone, description: 'App Store / Play Store' },
   { id: 'custom', label: 'Custom', icon: Code2, description: 'Raw custom payload' },
